@@ -40,4 +40,4 @@ Power BI (Power Query and DAX) and Excel.
 
 - `Mumbai_Airport_Dashboard_final.pbix`: the Power BI report
 - `mumbai_airports_data.xlsx`: the cleaned monthly data
-- `dashboard.png`: a preview of the dashboard
+- Screenshot of the Dashboard
