@@ -2,8 +2,6 @@
 
 A Power BI dashboard on Chhatrapati Shivaji Maharaj International Airport (CSMIA) and Navi Mumbai International Airport (NMIA), which started commercial flights on 25 December 2025.
 
-![Dashboard](dashboard.png)
-
 ## Objectives
 
 1. Compare CSMIA's passenger, flight and cargo traffic in 2026 with the same months of 2025.
